@@ -1,5 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+A movie web application built with Next.js and React as a learning project focused on understanding API integration, API design concepts, data fetching, and API testing.
 
+The project provides a movie-focused frontend interface and was developed to practice connecting a frontend application with external or custom APIs, handling API responses, and building a smooth user experience around movie data.
 ## Getting Started
 
 First, run the development server:
